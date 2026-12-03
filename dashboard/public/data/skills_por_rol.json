@@ -1,0 +1,247 @@
+[
+ {
+  "rol": "Analista de Datos",
+  "skill": "Estadística",
+  "ofertas": 4
+ },
+ {
+  "rol": "Analista de Datos",
+  "skill": "Python",
+  "ofertas": 4
+ },
+ {
+  "rol": "Analista de Datos",
+  "skill": "Power BI",
+  "ofertas": 3
+ },
+ {
+  "rol": "Analista de Datos",
+  "skill": "Excel",
+  "ofertas": 2
+ },
+ {
+  "rol": "Analista de Datos",
+  "skill": "Tableau",
+  "ofertas": 2
+ },
+ {
+  "rol": "Científico de Datos",
+  "skill": "SQL",
+  "ofertas": 6
+ },
+ {
+  "rol": "Científico de Datos",
+  "skill": "Estadística",
+  "ofertas": 5
+ },
+ {
+  "rol": "Científico de Datos",
+  "skill": "Machine Learning",
+  "ofertas": 5
+ },
+ {
+  "rol": "Científico de Datos",
+  "skill": "Pandas",
+  "ofertas": 4
+ },
+ {
+  "rol": "Científico de Datos",
+  "skill": "Python",
+  "ofertas": 4
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "skill": "Java",
+  "ofertas": 2
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "skill": "Kafka",
+  "ofertas": 2
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "skill": "Docker",
+  "ofertas": 1
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "skill": "Git",
+  "ofertas": 1
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "skill": "JUnit",
+  "ofertas": 1
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "skill": "HTML",
+  "ofertas": 5
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "skill": "Angular",
+  "ofertas": 4
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "skill": "CSS",
+  "ofertas": 4
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "skill": "TypeScript",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "skill": "Git",
+  "ofertas": 2
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "skill": "Spring Boot",
+  "ofertas": 4
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "skill": "Docker",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "skill": "Git",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "skill": "Java",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "skill": "JavaScript",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Python",
+  "skill": "Docker",
+  "ofertas": 6
+ },
+ {
+  "rol": "Desarrollador Python",
+  "skill": "Git",
+  "ofertas": 5
+ },
+ {
+  "rol": "Desarrollador Python",
+  "skill": "Linux",
+  "ofertas": 5
+ },
+ {
+  "rol": "Desarrollador Python",
+  "skill": "Django",
+  "ofertas": 3
+ },
+ {
+  "rol": "Desarrollador Python",
+  "skill": "FastAPI",
+  "ofertas": 3
+ },
+ {
+  "rol": "DevOps",
+  "skill": "AWS",
+  "ofertas": 3
+ },
+ {
+  "rol": "DevOps",
+  "skill": "Git",
+  "ofertas": 3
+ },
+ {
+  "rol": "DevOps",
+  "skill": "CI/CD",
+  "ofertas": 2
+ },
+ {
+  "rol": "DevOps",
+  "skill": "Linux",
+  "ofertas": 2
+ },
+ {
+  "rol": "DevOps",
+  "skill": "Docker",
+  "ofertas": 1
+ },
+ {
+  "rol": "Ingeniero de Datos",
+  "skill": "AWS",
+  "ofertas": 2
+ },
+ {
+  "rol": "Ingeniero de Datos",
+  "skill": "Airflow",
+  "ofertas": 2
+ },
+ {
+  "rol": "Ingeniero de Datos",
+  "skill": "Pandas",
+  "ofertas": 2
+ },
+ {
+  "rol": "Ingeniero de Datos",
+  "skill": "SQL",
+  "ofertas": 1
+ },
+ {
+  "rol": "QA Automation",
+  "skill": "JUnit",
+  "ofertas": 4
+ },
+ {
+  "rol": "QA Automation",
+  "skill": "Git",
+  "ofertas": 3
+ },
+ {
+  "rol": "QA Automation",
+  "skill": "Java",
+  "ofertas": 3
+ },
+ {
+  "rol": "QA Automation",
+  "skill": "Python",
+  "ofertas": 3
+ },
+ {
+  "rol": "QA Automation",
+  "skill": "Scrum",
+  "ofertas": 3
+ },
+ {
+  "rol": "Soporte TI",
+  "skill": "Atención al cliente",
+  "ofertas": 3
+ },
+ {
+  "rol": "Soporte TI",
+  "skill": "Excel",
+  "ofertas": 3
+ },
+ {
+  "rol": "Soporte TI",
+  "skill": "Linux",
+  "ofertas": 3
+ },
+ {
+  "rol": "Soporte TI",
+  "skill": "Redes",
+  "ofertas": 3
+ },
+ {
+  "rol": "Soporte TI",
+  "skill": "Windows",
+  "ofertas": 3
+ }
+]

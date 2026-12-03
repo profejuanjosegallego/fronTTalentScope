@@ -1,0 +1,402 @@
+[
+ {
+  "id_registro": "ENC-0001",
+  "fuente": "talentia",
+  "rol": "Desarrollador Full Stack",
+  "anios_experiencia": 2,
+  "salario_mensual_cop": 5520000,
+  "ciudad": "Bogotá",
+  "skills": "Java|Docker|Git",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0002",
+  "fuente": "uniandina",
+  "rol": "Soporte TI",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 2200000,
+  "ciudad": "Bogotá",
+  "skills": "Windows|Excel|Linux",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0003",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 1,
+  "salario_mensual_cop": 5500000,
+  "ciudad": "Bogotá",
+  "skills": "SQL|ETL|Docker",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0004",
+  "fuente": "talentia",
+  "rol": "Soporte TI",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 2200000,
+  "ciudad": "Bogotá",
+  "skills": "Linux|Windows|Redes",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0005",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Frontend",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 6080000,
+  "ciudad": "Remoto",
+  "skills": "JavaScript|HTML|TypeScript",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0006",
+  "fuente": "uniandina",
+  "rol": "Analista de Datos",
+  "anios_experiencia": 1,
+  "salario_mensual_cop": 3850000,
+  "ciudad": "Cali",
+  "skills": "Python|Power BI|Tableau",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0007",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Backend Java",
+  "anios_experiencia": 9,
+  "salario_mensual_cop": 8549999,
+  "ciudad": "Barranquilla",
+  "skills": "AWS|JUnit|Kafka",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0008",
+  "fuente": "talentia",
+  "rol": "DevOps",
+  "anios_experiencia": 9,
+  "salario_mensual_cop": 10450000,
+  "ciudad": "Cali",
+  "skills": "AWS|Kubernetes|Git",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0009",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 1,
+  "salario_mensual_cop": 5500000,
+  "ciudad": "Remoto",
+  "skills": "ETL|Spark|Docker",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0010",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Frontend",
+  "anios_experiencia": 9,
+  "salario_mensual_cop": 7220000,
+  "ciudad": "Bogotá",
+  "skills": "HTML|CSS|React",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0011",
+  "fuente": "talentia",
+  "rol": "Analista de Datos",
+  "anios_experiencia": 7,
+  "salario_mensual_cop": 5950000,
+  "ciudad": "Bogotá",
+  "skills": "Estadística|Python|Power BI",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0012",
+  "fuente": "talentia",
+  "rol": "Desarrollador Full Stack",
+  "anios_experiencia": 5,
+  "salario_mensual_cop": 6899999,
+  "ciudad": "Remoto",
+  "skills": "SQL|Docker|Git",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0013",
+  "fuente": "talentia",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 4,
+  "salario_mensual_cop": 5880000,
+  "ciudad": "Bogotá",
+  "skills": "Python|Docker|Pytest",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0014",
+  "fuente": "talentia",
+  "rol": "Soporte TI",
+  "anios_experiencia": 10,
+  "salario_mensual_cop": 4400000,
+  "ciudad": "Cali",
+  "skills": "Excel|Redes|Windows",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0015",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Full Stack",
+  "anios_experiencia": 2,
+  "salario_mensual_cop": 5520000,
+  "ciudad": "Barranquilla",
+  "skills": "Java|Spring Boot|React",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0016",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 8000000,
+  "ciudad": "Barranquilla",
+  "skills": "SQL|ETL|Airflow",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0017",
+  "fuente": "uniandina",
+  "rol": "Científico de Datos",
+  "anios_experiencia": 4,
+  "salario_mensual_cop": 7279999,
+  "ciudad": "Barranquilla",
+  "skills": "Estadística|Machine Learning|SQL",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0018",
+  "fuente": "uniandina",
+  "rol": "QA Automation",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 4680000,
+  "ciudad": "Bogotá",
+  "skills": "Java|Scrum|JUnit",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0019",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 5000000,
+  "ciudad": "Remoto",
+  "skills": "Spark|ETL|Pandas",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0020",
+  "fuente": "talentia",
+  "rol": "Analista de Datos",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 5600000,
+  "ciudad": "Remoto",
+  "skills": "Power BI|SQL|Pandas",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0021",
+  "fuente": "uniandina",
+  "rol": "Científico de Datos",
+  "anios_experiencia": 9,
+  "salario_mensual_cop": 9879999,
+  "ciudad": "Barranquilla",
+  "skills": "Scikit-learn|Estadística|SQL",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0022",
+  "fuente": "uniandina",
+  "rol": "QA Automation",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 5760000,
+  "ciudad": "Barranquilla",
+  "skills": "JUnit|Cypress|Selenium",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0023",
+  "fuente": "talentia",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 5460000,
+  "ciudad": "Medellín",
+  "skills": "Django|FastAPI|Git",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0024",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 4200000,
+  "ciudad": "Remoto",
+  "skills": "Django|FastAPI|Git",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0025",
+  "fuente": "talentia",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 5460000,
+  "ciudad": "Medellín",
+  "skills": "Git|FastAPI|Linux",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0026",
+  "fuente": "uniandina",
+  "rol": "DevOps",
+  "anios_experiencia": 1,
+  "salario_mensual_cop": 6050000,
+  "ciudad": "Barranquilla",
+  "skills": "Linux|CI/CD|Git",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0027",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 2,
+  "salario_mensual_cop": 5040000,
+  "ciudad": "Cali",
+  "skills": "Git|SQL|Docker",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0028",
+  "fuente": "uniandina",
+  "rol": "Científico de Datos",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 5200000,
+  "ciudad": "Remoto",
+  "skills": "Machine Learning|Pandas|Python",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0029",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Frontend",
+  "anios_experiencia": 10,
+  "salario_mensual_cop": 7600000,
+  "ciudad": "Cali",
+  "skills": "HTML|TypeScript|React",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0030",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 8,
+  "salario_mensual_cop": 9000000,
+  "ciudad": "Medellín",
+  "skills": "Airflow|Pandas|SQL",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0031",
+  "fuente": "talentia",
+  "rol": "Ingeniero de Datos",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 6500000,
+  "ciudad": "Cali",
+  "skills": "Python|ETL|Spark",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0032",
+  "fuente": "talentia",
+  "rol": "Desarrollador Frontend",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 4939999,
+  "ciudad": "Barranquilla",
+  "skills": "Angular|Git|TypeScript",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0033",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 5460000,
+  "ciudad": "Medellín",
+  "skills": "Linux|Django|FastAPI",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0034",
+  "fuente": "uniandina",
+  "rol": "DevOps",
+  "anios_experiencia": 9,
+  "salario_mensual_cop": 10450000,
+  "ciudad": "Barranquilla",
+  "skills": "Git|AWS|Docker",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0035",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 6720000,
+  "ciudad": "Barranquilla",
+  "skills": "FastAPI|SQL|Docker",
+  "modalidad": "Híbrido"
+ },
+ {
+  "id_registro": "ENC-0036",
+  "fuente": "talentia",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 6,
+  "salario_mensual_cop": 6720000,
+  "ciudad": "Barranquilla",
+  "skills": "Django|Docker|Linux",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0037",
+  "fuente": "uniandina",
+  "rol": "Analista de Datos",
+  "anios_experiencia": 0,
+  "salario_mensual_cop": 3500000,
+  "ciudad": "Remoto",
+  "skills": "Excel|Estadística|Pandas",
+  "modalidad": "Remoto"
+ },
+ {
+  "id_registro": "ENC-0038",
+  "fuente": "talentia",
+  "rol": "Soporte TI",
+  "anios_experiencia": 7,
+  "salario_mensual_cop": 3740000,
+  "ciudad": "Medellín",
+  "skills": "Atención al cliente|Linux|Windows",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0039",
+  "fuente": "uniandina",
+  "rol": "Desarrollador Python",
+  "anios_experiencia": 8,
+  "salario_mensual_cop": 7560000,
+  "ciudad": "Barranquilla",
+  "skills": "SQL|Pytest|Django",
+  "modalidad": "Presencial"
+ },
+ {
+  "id_registro": "ENC-0040",
+  "fuente": "talentia",
+  "rol": "Desarrollador Frontend",
+  "anios_experiencia": 3,
+  "salario_mensual_cop": 4939999,
+  "ciudad": "Remoto",
+  "skills": "React|HTML|TypeScript",
+  "modalidad": "Híbrido"
+ }
+]

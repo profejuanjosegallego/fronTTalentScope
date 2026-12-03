@@ -1,0 +1,16 @@
+{
+ "generado": "2026-11-19T10:30:36",
+ "archivos": [
+  "ciudad_modalidad",
+  "empleabilidad",
+  "encuestas",
+  "ofertas",
+  "resumen",
+  "rol_experiencia",
+  "salario_por_skill",
+  "salarios_por_rol",
+  "skills_por_rol",
+  "top_skills"
+ ],
+ "errores": []
+}

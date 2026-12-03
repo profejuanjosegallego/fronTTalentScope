@@ -1,0 +1,44 @@
+[
+ {
+  "ciudad": "Barranquilla",
+  "Híbrido": 1,
+  "Presencial": 1,
+  "Remoto": 0,
+  "Total": 2
+ },
+ {
+  "ciudad": "Bogotá",
+  "Híbrido": 7,
+  "Presencial": 4,
+  "Remoto": 0,
+  "Total": 11
+ },
+ {
+  "ciudad": "Cali",
+  "Híbrido": 5,
+  "Presencial": 1,
+  "Remoto": 0,
+  "Total": 6
+ },
+ {
+  "ciudad": "Medellín",
+  "Híbrido": 8,
+  "Presencial": 1,
+  "Remoto": 0,
+  "Total": 9
+ },
+ {
+  "ciudad": "Remoto",
+  "Híbrido": 0,
+  "Presencial": 0,
+  "Remoto": 12,
+  "Total": 12
+ },
+ {
+  "ciudad": "Total",
+  "Híbrido": 21,
+  "Presencial": 7,
+  "Remoto": 12,
+  "Total": 40
+ }
+]

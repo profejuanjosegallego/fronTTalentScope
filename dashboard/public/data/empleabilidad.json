@@ -1,0 +1,30 @@
+[
+ {
+  "programa": "Tecnología en Redes",
+  "egresados": 13,
+  "empleados": 11,
+  "tasa": 84.6,
+  "salario_mediano": 4612825.0
+ },
+ {
+  "programa": "Tecnología en Desarrollo de Software",
+  "egresados": 20,
+  "empleados": 16,
+  "tasa": 80.0,
+  "salario_mediano": 3911712.5
+ },
+ {
+  "programa": "Ingeniería de Sistemas",
+  "egresados": 17,
+  "empleados": 9,
+  "tasa": 52.9,
+  "salario_mediano": 4347891.0
+ },
+ {
+  "programa": "Analítica de Datos",
+  "egresados": 10,
+  "empleados": 4,
+  "tasa": 40.0,
+  "salario_mediano": 3259029.5
+ }
+]

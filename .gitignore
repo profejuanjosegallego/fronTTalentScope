@@ -1,0 +1,46 @@
+# ============================================================
+# TalentScope · qué NO se sube al repositorio
+# Regla: se sube el código y los datos de entrada; no se sube
+# lo que cada quien instala o lo que el pipeline genera.
+# ============================================================
+
+# ---------- Python ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- Salidas del pipeline (se regeneran con python -m talentscope.pipeline ...) ----------
+logs/
+data/processed/*
+!data/processed/.gitkeep
+reportes/*
+!reportes/.gitkeep
+
+# ---------- Dashboard (Node / Vite) ----------
+node_modules/
+dashboard/dist/
+dashboard/.vite/
+npm-debug.log*
+yarn-error.log*
+# OJO: dashboard/public/data/*.json SÍ se sube, para que el dashboard abra sin correr Python.
+
+# ---------- Secretos y configuración local ----------
+.env
+.env.*
+
+# ---------- Editores ----------
+.vscode/
+.idea/
+*.swp
+
+# ---------- Windows, Mac y Office ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

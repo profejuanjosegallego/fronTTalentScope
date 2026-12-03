@@ -1,0 +1,21 @@
+/* HU-138 (Johan): colores del dashboard. Todos los componentes y gráficos usan estas variables.
+   Para el modo oscuro: agrega  [data-tema="oscuro"] { ... }  redefiniendo las mismas variables. */
+:root {
+  --fondo: #f3f4f6;
+  --superficie: #ffffff;
+  --texto: #111827;
+  --suave: #6b7280;
+  --borde: #e5e7eb;
+  --lateral: #0f172a;
+  --lateral-texto: #cbd5e1;
+  --lateral-activo: #1e293b;
+  --acento: #0e7490;
+  --serie-1: #2a78d6;
+  --serie-2: #eb6834;
+  --serie-3: #1baf7a;
+  --bueno: #15803d;
+  --alerta: #b45309;
+  --critico: #b91c1c;
+  --radio: 10px;
+  --fuente: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}

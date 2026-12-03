@@ -1,0 +1,52 @@
+[
+ {
+  "skill": "Git",
+  "ofertas": 17,
+  "pct_ofertas": 42.5
+ },
+ {
+  "skill": "SQL",
+  "ofertas": 13,
+  "pct_ofertas": 32.5
+ },
+ {
+  "skill": "Python",
+  "ofertas": 13,
+  "pct_ofertas": 32.5
+ },
+ {
+  "skill": "Docker",
+  "ofertas": 11,
+  "pct_ofertas": 27.5
+ },
+ {
+  "skill": "Linux",
+  "ofertas": 10,
+  "pct_ofertas": 25.0
+ },
+ {
+  "skill": "Estadística",
+  "ofertas": 9,
+  "pct_ofertas": 22.5
+ },
+ {
+  "skill": "Java",
+  "ofertas": 8,
+  "pct_ofertas": 20.0
+ },
+ {
+  "skill": "Pandas",
+  "ofertas": 7,
+  "pct_ofertas": 17.5
+ },
+ {
+  "skill": "JUnit",
+  "ofertas": 5,
+  "pct_ofertas": 12.5
+ },
+ {
+  "skill": "Excel",
+  "ofertas": 5,
+  "pct_ofertas": 12.5
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "skill": "Machine Learning",
+  "salario_mediano": 9750000.0,
+  "ofertas": 5
+ },
+ {
+  "skill": "Pandas",
+  "salario_mediano": 9400000.0,
+  "ofertas": 7
+ },
+ {
+  "skill": "Java",
+  "salario_mediano": 7625000.0,
+  "ofertas": 8
+ },
+ {
+  "skill": "HTML",
+  "salario_mediano": 7149999.5,
+  "ofertas": 5
+ },
+ {
+  "skill": "React",
+  "salario_mediano": 7149999.5,
+  "ofertas": 5
+ },
+ {
+  "skill": "JavaScript",
+  "salario_mediano": 7149999.5,
+  "ofertas": 5
+ },
+ {
+  "skill": "JUnit",
+  "salario_mediano": 6800000.0,
+  "ofertas": 5
+ },
+ {
+  "skill": "Estadística",
+  "salario_mediano": 6600000.0,
+  "ofertas": 9
+ },
+ {
+  "skill": "SQL",
+  "salario_mediano": 6600000.0,
+  "ofertas": 13
+ },
+ {
+  "skill": "Python",
+  "salario_mediano": 6600000.0,
+  "ofertas": 13
+ },
+ {
+  "skill": "Git",
+  "salario_mediano": 6450000.0,
+  "ofertas": 17
+ },
+ {
+  "skill": "AWS",
+  "salario_mediano": 6450000.0,
+  "ofertas": 5
+ },
+ {
+  "skill": "Spring Boot",
+  "salario_mediano": 5400000.0,
+  "ofertas": 5
+ },
+ {
+  "skill": "Docker",
+  "salario_mediano": 5400000.0,
+  "ofertas": 11
+ },
+ {
+  "skill": "Linux",
+  "salario_mediano": 4950000.0,
+  "ofertas": 10
+ },
+ {
+  "skill": "Excel",
+  "salario_mediano": 4150000.0,
+  "ofertas": 5
+ }
+]

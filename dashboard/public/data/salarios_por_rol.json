@@ -1,0 +1,62 @@
+[
+ {
+  "rol": "Analista de Datos",
+  "mediana": 4725000.0,
+  "p25": 3762500.0,
+  "p75": 5687500.0
+ },
+ {
+  "rol": "Científico de Datos",
+  "mediana": 7279999.0,
+  "p25": 6239999.5,
+  "p75": 8579999.0
+ },
+ {
+  "rol": "Desarrollador Backend Java",
+  "mediana": 8549999.0,
+  "p25": 8549999.0,
+  "p75": 8549999.0
+ },
+ {
+  "rol": "Desarrollador Frontend",
+  "mediana": 6080000.0,
+  "p25": 4939999.0,
+  "p75": 7220000.0
+ },
+ {
+  "rol": "Desarrollador Full Stack",
+  "mediana": 5520000.0,
+  "p25": 5520000.0,
+  "p75": 6209999.5
+ },
+ {
+  "rol": "Desarrollador Python",
+  "mediana": 5460000.0,
+  "p25": 5460000.0,
+  "p75": 6720000.0
+ },
+ {
+  "rol": "DevOps",
+  "mediana": 10450000.0,
+  "p25": 8250000.0,
+  "p75": 10450000.0
+ },
+ {
+  "rol": "Ingeniero de Datos",
+  "mediana": 6000000.0,
+  "p25": 5500000.0,
+  "p75": 7625000.0
+ },
+ {
+  "rol": "QA Automation",
+  "mediana": 5220000.0,
+  "p25": 4950000.0,
+  "p75": 5490000.0
+ },
+ {
+  "rol": "Soporte TI",
+  "mediana": 2970000.0,
+  "p25": 2200000.0,
+  "p75": 3905000.0
+ }
+]
